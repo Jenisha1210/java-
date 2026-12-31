@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class posnegzeo{
+     public static void main(String[] args){
+         Scanner sc=new Scanner(System.in);
+         System.out.println("enter the number:");
+         int num = sc.nextInt();
+         if(num > 0){
+            System.out.println("positive");
+         }else if(num < 0){
+              System.out.println("Negative");
+         }else{
+             System.out.printl("Zero");
+         }
+         sc.close();
+    }
+}
+   
+          
